@@ -1,10 +1,10 @@
 {
-  "catalogVersion": 3,
+  "catalogVersion": 4,
   "minAppVersion": "0.6.0",
   "announcement": "",
   "submissionRepo": "saha-likhon/Astvion-Data",
   "submissionUrl": "https://github.com/saha-likhon/Astvion-Data/issues/new",
   "catalogUrl": "https://raw.githubusercontent.com/saha-likhon/Astvion-Data/main/apps.json",
-  "appCount": 761,
+  "appCount": 1030,
   "updatedAt": "2026-12-26"
 }

@@ -2,9 +2,9 @@
 
 # Astvion Data
 
-### The open catalog behind Astvion Store — 546 open-source Android apps.
+### The open catalog behind Astvion Store — 761 open-source Android apps.
 
-[![Catalog](https://img.shields.io/badge/catalog-546%20apps-f59e0b.svg)](apps.json)
+[![Catalog](https://img.shields.io/badge/catalog-761%20apps-f59e0b.svg)](apps.json)
 [![Categories](https://img.shields.io/badge/categories-15-blue.svg)](#catalog-at-a-glance)
 [![Store](https://img.shields.io/badge/Astvion%20Store-Android-3ddc84.svg)](https://github.com/saha-likhon/Astvion-Store)
 [![Website](https://img.shields.io/badge/website-astvionstore.vercel.app-black.svg)](https://astvionstore.vercel.app)
@@ -32,7 +32,7 @@ developer's own GitHub release.
 
 | File | Purpose |
 |---|---|
-| [`apps.json`](apps.json) | The full catalog — a JSON array of 546 app entries ([schema](#entry-schema-appsjson)) |
+| [`apps.json`](apps.json) | The full catalog — a JSON array of 761 app entries ([schema](#entry-schema-appsjson)) |
 | [`config.json`](config.json) | Remote config: `catalogVersion`, `minAppVersion`, optional announcement, submission links |
 | `README.md` | This file |
 
@@ -43,7 +43,7 @@ Raw URLs:
 
 ## Catalog at a glance
 
-546 apps across 15 categories:
+761 apps across 15 categories:
 
 | Category | Apps | Category | Apps |
 |---|---:|---|---:|

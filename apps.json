@@ -15853,5 +15853,20 @@
     "license": "Open source",
     "iconUrl": "https://raw.githubusercontent.com/flectar/mail/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "assetKeyword": ""
+  },
+  {
+    "id": "caffeine-mrsihab",
+    "name": "Caffeine",
+    "author": "Shoaib Hossain",
+    "category": "Tools",
+    "repo": "MrSIHAB/caffeine",
+    "packageName": "com.mrsihab.caffeine",
+    "description": "Keep your screen awake for a chosen duration without changing display timeout settings.",
+    "rating": 4.5,
+    "featured": false,
+    "source": "GitHub",
+    "license": "MIT",
+    "iconUrl": "https://raw.githubusercontent.com/MrSIHAB/caffeine/main/fastlane/metadata/android/en-US/images/icon.png",
+    "assetKeyword": ""
   }
 ]

@@ -30,21 +30,6 @@
     "assetKeyword": ""
   },
   {
-    "id": "vexon-music",
-    "name": "VEXON MUSIC",
-    "author": "Saha Likhon",
-    "category": "Music",
-    "repo": "saha-likhon/VEXON-MUSIC",
-    "packageName": "com.likhon.totomusic",
-    "description": "Clean music player with equalizer and offline library.",
-    "rating": 4.7,
-    "featured": true,
-    "source": "GitHub",
-    "license": "Open source",
-    "iconUrl": "https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "assetKeyword": ""
-  },
-  {
     "id": "seal",
     "name": "Seal",
     "author": "JunkFood02",

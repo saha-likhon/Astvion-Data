@@ -30,6 +30,21 @@
     "assetKeyword": ""
   },
   {
+    "id": "shirabe",
+    "name": "Shirabe",
+    "author": "Saha Likhon",
+    "category": "Music",
+    "repo": "saha-likhon/shirabe",
+    "packageName": "com.sahalikhon.shirabe",
+    "description": "Free, open-source online music app for Android.",
+    "rating": 4.5,
+    "featured": true,
+    "source": "GitHub",
+    "license": "GPL-3.0",
+    "iconUrl": "https://raw.githubusercontent.com/saha-likhon/shirabe/main/app/src/main/res/drawable-nodpi/shirabe_icon.png",
+    "assetKeyword": ""
+  },
+  {
     "id": "seal",
     "name": "Seal",
     "author": "JunkFood02",

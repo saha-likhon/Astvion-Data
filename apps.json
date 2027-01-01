@@ -12,7 +12,7 @@
     "source": "GitHub",
     "license": "Open source",
     "iconUrl": "https://raw.githubusercontent.com/saha-likhon/Nokshi-Keyboard/main/assets/icon.png",
-    "assetKeyword": ""
+    "assetKeyword": "arm64-v8a"
   },
   {
     "id": "nabbo",
@@ -27,7 +27,7 @@
     "source": "GitHub",
     "license": "Open source",
     "iconUrl": "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/icon.png",
-    "assetKeyword": ""
+    "assetKeyword": "arm64-v8a"
   },
   {
     "id": "shirabe",
@@ -43,6 +43,21 @@
     "license": "GPL-3.0",
     "iconUrl": "https://raw.githubusercontent.com/saha-likhon/shirabe/main/app/src/main/res/drawable-nodpi/shirabe_icon.png",
     "assetKeyword": "arm64-v8a"
+  },
+  {
+    "id": "astvion-store",
+    "name": "Astvion Store",
+    "author": "Saha Likhon",
+    "category": "Tools",
+    "repo": "saha-likhon/Astvion-Store",
+    "packageName": "com.sahalikhon.astvion",
+    "description": "Free, open-source Android app store. No account, no ads.",
+    "rating": 4.8,
+    "featured": true,
+    "source": "GitHub",
+    "license": "GPL-3.0",
+    "iconUrl": "https://raw.githubusercontent.com/saha-likhon/Astvion-Store/main/assets/icon.png",
+    "assetKeyword": "Astvion-Store"
   },
   {
     "id": "seal",
